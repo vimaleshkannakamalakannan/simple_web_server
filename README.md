@@ -1,6 +1,6 @@
 # EX01 Developing a Simple Webserver
 
-# Date:01\12\2026
+# Date:02\12\2026
 
 # AIM:
 To develop a simple webserver to serve html pages and display the configuration details of laptop.
@@ -70,7 +70,9 @@ th {
 
 # OUTPUT:
 
-
+![alt text](<../Screenshot 2026-12-02 100406.png>)
 
 # RESULT:
 The program for implementing simple webserver is executed successfully.
+
+
