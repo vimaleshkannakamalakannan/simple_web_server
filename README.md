@@ -22,6 +22,7 @@ Serving the HTML pages.
 Testing the webserver.
 
 # PROGRAM:
+
 ```
 <html>
 <head>
@@ -71,9 +72,8 @@ th {
 # OUTPUT:
 
 ![alt text](<Screenshot 2026-12-02 100406.png>)
-![alt text](<Screenshot 2026-12-02 100406.png>)
 
 # RESULT:
-The program for implementing simple webserver is executed successfully.
+The program for implementing simple webserver is executed successfully..
 
 
